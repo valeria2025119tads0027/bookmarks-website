@@ -1,0 +1,213 @@
+body {
+    margin:0;
+    padding:0;
+    font-family:helvetica, sans-serif;
+}
+
+p {
+    margin:0;
+    padding:0 0 10px;
+}
+
+h1, h2, h3, h4 {
+    font-weight:normal;
+    color:#333;
+}
+
+h1 {
+    font-size:25px;
+    border-bottom:1px solid #ccc;
+    padding:0 0 10px;
+    margin:0 0 20px;
+}
+
+h2 {
+    font-size:20px;
+    margin:0 0 15px;
+}
+
+a {
+    color:#00acd6;
+    text-decoration:none;
+}
+
+a:hover {
+    color:#005161;
+}
+
+#header {
+    padding:10px 100px;
+    background:#51b254;
+    color:#fff;
+    overflow:hidden;
+    border-bottom:4px solid #3e8841;
+}
+
+#header .logo {
+    font-weight:bold;
+    float:left;
+    margin-right:20px;
+}
+
+#header ul.menu {
+    list-style:none;
+    float:left;
+    margin:0;
+    padding:0;
+}
+
+#header ul.menu li {
+    float:left;
+    margin:0 10px;
+}
+
+#header ul.menu li.selected a {
+    color:#222;
+    font-weight:bold;
+}
+
+#header .user {
+    float:right;
+}
+
+#content {
+    padding:30px 100px;
+}
+
+/* Formulários */
+form {
+    overflow:hidden;
+}
+
+form p {
+    width:100%;
+    overflow:hidden;
+}
+
+label {
+    float:left;
+    width:100px;
+    padding-top:5px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+textarea {
+    float:left;
+    width:300px;
+    padding:5px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+textarea {
+    height:100px;
+}
+
+input[type="submit"],
+a.button {
+    background:#51b254;
+    color:#fff;
+    padding:10px 20px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+input[type="submit"]:hover,
+a.button:hover {
+    background:#3e8841;
+}
+
+.errorlist {
+    color:#c00;
+    list-style:none;
+    padding:0;
+    margin:0 0 10px;
+}
+
+/* Mensagens do Django */
+ul.messages {
+    margin:0;
+    padding:0;
+}
+
+ul.messages li {
+    margin:0 0 10px 0;
+    padding:10px 20px;
+    list-style:none;
+    background:#f2f2f2;
+    border-left:4px solid #51b254;
+}
+
+ul.messages li.success {
+    border-left-color:#51b254;
+}
+
+ul.messages li.error {
+    border-left-color:#c00;
+}
+
+/* Pré-visualização de imagem */
+.image-preview {
+    float: left;
+    margin-right: 20px;
+    max-width: 400px;
+    height: auto;
+}
+
+
+/* Estilos para a lista de imagens e grelha */
+#image-list {
+  margin-top: 20px;
+  overflow: hidden;
+}
+.image {
+  float: left;
+  width: 300px;
+  height: 380px;
+  margin: 0 20px 20px 0;
+  background: #efefef;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.image img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
+.image .info {
+  padding: 15px;
+}
+.image .info a.title {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#people-list {
+  margin-top: 20px;
+  overflow: hidden;
+}
+.user {
+  float: left;
+  width: 180px;
+  margin: 0 20px 20px 0;
+  text-align: center;
+}
+.user img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.user .info {
+  margin-top: 10px;
+}
+.user .info a.title {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
